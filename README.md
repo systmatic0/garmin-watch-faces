@@ -2,8 +2,8 @@
 
 Watch faces I design for my Garmin Instinct 2X. Each one has its own folder, with its code, artwork and build instructions.
 
-## [Bog and Bonfire](bog-and-bonfire)
+## [Elsewhere](elsewhere)
 
-A wild Estonian bog and a winter forest, under a sun and moon that follow the real sky.
+Small pixel places under a sun and moon that follow the real sky. So far a wild Estonian bog and a winter forest.
 
-[![Both sceneries going through one day](bog-and-bonfire/docs/day.gif)](bog-and-bonfire)
+[![Both sceneries going through one day](elsewhere/docs/day.gif)](elsewhere)

@@ -1,6 +1,6 @@
-# Bog and Bonfire
+# Elsewhere
 
-A watch face for the Garmin Instinct 2X, with two sceneries: a wild Estonian bog and a winter forest.
+A watch face for the Garmin Instinct 2X: small pixel places under the real sky. So far there are two sceneries, a wild Estonian bog and a winter forest.
 
 ![Both sceneries going through one day](docs/day.gif)
 
