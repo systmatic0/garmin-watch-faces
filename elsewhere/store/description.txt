@@ -1,0 +1,20 @@
+Elsewhere
+
+Small pixel places for the Instinct 2X, under the real sky.
+
+Choose where to be:
+- Wild bog: an Estonian bog with a hammock between two pines
+- Winter forest: snow, dark trees and a bonfire
+
+More sceneries may follow.
+
+- The sun and moon follow the real sky where you are. The moon comes out after sunset, in its actual phase.
+- When you raise your wrist, the scenery moves for about ten seconds: the hammock swings, the water ripples, the fire burns, the snow falls. Then everything holds still to save battery.
+- The round window shows up to three values and rearranges itself as the numbers grow.
+- Choose the scenery and every value in the settings: steps, body battery, heart rate, watch battery, date, calories, distance, floors, altitude, sunrise and sunset, notifications or intensity minutes.
+
+Free. Made for the Instinct 2X only.
+
+Location is used only on the watch, to place the sun and moon. The watch face sends nothing anywhere.
+
+Code: https://github.com/systmatic0/garmin-watch-faces

@@ -22,6 +22,7 @@ You need Garmin's [Connect IQ SDK](https://developer.garmin.com/connect-iq/sdk/)
 ```
 ./build.sh        # builds bin/MountainCamp.prg
 ./build.sh sim    # also opens it in the simulator
+./build.sh store  # builds store/Elsewhere.iq, the file for the Connect IQ Store
 ```
 
 The first build creates a signing key, `developer_key.der`, in the folder above. Keep it private.
