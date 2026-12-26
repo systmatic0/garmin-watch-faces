@@ -1,0 +1,24 @@
+<strings>
+    <string id="AppName">Bog and Bonfire</string>
+    <string id="Slot0">Scenery</string>
+    <string id="Slot1">First value</string>
+    <string id="Slot2">Second value</string>
+    <string id="Slot3">Third value</string>
+    <string id="Slot4">Footer</string>
+    <string id="Metric0">Off</string>
+    <string id="Metric1">Steps</string>
+    <string id="Metric2">Body battery</string>
+    <string id="Metric3">Heart rate</string>
+    <string id="Metric4">Watch battery</string>
+    <string id="Metric5">Date</string>
+    <string id="Metric6">Calories</string>
+    <string id="Metric7">Distance</string>
+    <string id="Metric8">Floors climbed</string>
+    <string id="Metric9">Altitude</string>
+    <string id="Metric10">Sunrise / sunset</string>
+    <string id="Metric11">Notifications</string>
+    <string id="Metric12">Intensity minutes (week)</string>
+    <string id="Scene0">Wild bog</string>
+    <string id="Scene1">Winter forest</string>
+    <string id="MenuTitle">Settings</string>
+</strings>

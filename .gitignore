@@ -1,0 +1,14 @@
+# Private: the signing key, and a data field that contains saved locations
+*.der
+*.pem
+/TrailScreen/
+
+# Generated
+/bin/
+*.prg
+*.iq
+/preview*
+/nav-idea.png
+/run-ideas.gif
+__pycache__/
+.DS_Store

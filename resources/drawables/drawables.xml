@@ -1,0 +1,30 @@
+<resources>
+    <drawables>
+        <bitmap id="LauncherIcon" filename="launcher_icon.png" dithering="none"/>
+        <bitmap id="Bog0" filename="bog_day.png" dithering="none"/>
+        <bitmap id="BogFront0" filename="bog_front_day.png" dithering="none"/>
+        <bitmap id="Hammock0" filename="hammock_day.png" dithering="none"/>
+        <bitmap id="PoolLeft0" filename="pool_left_day.png" dithering="none"/>
+        <bitmap id="PoolRight0" filename="pool_right_day.png" dithering="none"/>
+        <bitmap id="Bog1" filename="bog_dusk.png" dithering="none"/>
+        <bitmap id="BogFront1" filename="bog_front_dusk.png" dithering="none"/>
+        <bitmap id="Hammock1" filename="hammock_dusk.png" dithering="none"/>
+        <bitmap id="PoolLeft1" filename="pool_left_dusk.png" dithering="none"/>
+        <bitmap id="PoolRight1" filename="pool_right_dusk.png" dithering="none"/>
+        <bitmap id="Bog2" filename="bog_night.png" dithering="none"/>
+        <bitmap id="BogFront2" filename="bog_front_night.png" dithering="none"/>
+        <bitmap id="Hammock2" filename="hammock_night.png" dithering="none"/>
+        <bitmap id="PoolLeft2" filename="pool_left_night.png" dithering="none"/>
+        <bitmap id="PoolRight2" filename="pool_right_night.png" dithering="none"/>
+        <bitmap id="Forest0" filename="forest_day.png" dithering="none"/>
+        <bitmap id="ForestFront0" filename="forest_front_day.png" dithering="none"/>
+        <bitmap id="Fire0" filename="fire_day.png" dithering="none"/>
+        <bitmap id="Forest1" filename="forest_dusk.png" dithering="none"/>
+        <bitmap id="ForestFront1" filename="forest_front_dusk.png" dithering="none"/>
+        <bitmap id="Fire1" filename="fire_dusk.png" dithering="none"/>
+        <bitmap id="Forest2" filename="forest_night.png" dithering="none"/>
+        <bitmap id="ForestFront2" filename="forest_front_night.png" dithering="none"/>
+        <bitmap id="Fire2" filename="fire_night.png" dithering="none"/>
+        <bitmap id="ForestIcon" filename="forest_icon.png" dithering="none"/>
+    </drawables>
+</resources>
