@@ -6,11 +6,11 @@ CIQ="$HOME/Library/Application Support/Garmin/ConnectIQ"
 [ -f "$CIQ/current-sdk.cfg" ] || { echo "No Connect IQ SDK selected. Install one with Garmin's SDK Manager first."; exit 1; }
 [ -d "$CIQ/Devices/instinct2x" ] || { echo "Download the 'Instinct 2X' device in SDK Manager first."; exit 1; }
 SDK="$(cat "$CIQ/current-sdk.cfg")"; SDK="${SDK%/}"
-if [ ! -f developer_key.der ]; then
-    (umask 077; openssl genrsa 4096 2>/dev/null | openssl pkcs8 -topk8 -inform PEM -outform DER -nocrypt -out developer_key.der)
+if [ ! -f ../developer_key.der ]; then
+    (umask 077; openssl genrsa 4096 2>/dev/null | openssl pkcs8 -topk8 -inform PEM -outform DER -nocrypt -out ../developer_key.der)
 fi
 mkdir -p bin
-"$SDK/bin/monkeyc" -f monkey.jungle -d instinct2x -y developer_key.der -o bin/MountainCamp.prg -w
+"$SDK/bin/monkeyc" -f monkey.jungle -d instinct2x -y ../developer_key.der -o bin/MountainCamp.prg -w
 echo "Built bin/MountainCamp.prg"
 if [ "$1" = sim ]; then
     "$SDK/bin/connectiq"; sleep 5

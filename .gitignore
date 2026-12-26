@@ -4,10 +4,11 @@
 /TrailScreen/
 
 # Generated
-/bin/
+bin/
 *.prg
 *.iq
-/preview*
+preview*.png
+preview*.gif
 /nav-idea.png
 /run-ideas.gif
 __pycache__/
