@@ -1,6 +1,6 @@
 # Garmin Watch Faces
 
-Watch faces I design for my Garmin Instinct 2X. Each one has its own folder, with its code, artwork and build instructions.
+Watch faces I design for my Garmin Instinct 2X, some of which also run on similar watches. Each one has its own folder, with its code, artwork and build instructions.
 
 ## [Elsewhere](elsewhere)
 

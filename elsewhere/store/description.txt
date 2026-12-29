@@ -1,6 +1,6 @@
 Elsewhere
 
-Small pixel places for the Instinct 2X, under the real sky.
+Small pixel places for Instinct watches, under the real sky.
 
 Choose where to be:
 - Wild bog: an Estonian bog with a hammock between two pines
@@ -13,7 +13,7 @@ More sceneries may follow.
 - The round window shows up to three values and rearranges itself as the numbers grow.
 - Choose the scenery and every value in the settings: steps, body battery, heart rate, watch battery, date, calories, distance, floors, altitude, sunrise and sunset, notifications or intensity minutes.
 
-Free. Made for the Instinct 2X only.
+Free. Made for the Instinct 2X, Instinct 2, Instinct 3 Solar, Instinct E 45 mm and Descent G1.
 
 Location is used only on the watch, to place the sun and moon. The watch face sends nothing anywhere.
 
