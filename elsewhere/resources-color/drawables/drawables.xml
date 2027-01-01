@@ -1,0 +1,10 @@
+<resources>
+    <drawables>
+        <bitmap id="LauncherIcon" filename="launcher_icon.png" dithering="none">
+            <palette disableTransparency="true"><color>000000</color><color>555555</color><color>AA0000</color><color>AAAAAA</color><color>FF5500</color><color>FFAA00</color><color>FFAA55</color><color>FFFFFF</color></palette>
+        </bitmap>
+        <bitmap id="ForestIcon" filename="forest_icon.png" dithering="none">
+            <palette disableTransparency="true"><color>000000</color><color>555555</color><color>AAAAAA</color><color>FF5500</color><color>FFAA00</color><color>FFAA55</color><color>FFFF55</color><color>FFFFFF</color></palette>
+        </bitmap>
+    </drawables>
+</resources>

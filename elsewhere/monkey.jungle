@@ -1,3 +1,173 @@
 project.manifest = manifest.xml
 base.sourcePath = source
 base.resourcePath = resources
+
+# Black and white, 176 x 176
+descentg1.sourcePath = source;source-mono
+descentg1.resourcePath = resources;resources-mono
+instinct2.sourcePath = source;source-mono
+instinct2.resourcePath = resources;resources-mono
+instinct2x.sourcePath = source;source-mono
+instinct2x.resourcePath = resources;resources-mono
+instinct3solar45mm.sourcePath = source;source-mono
+instinct3solar45mm.resourcePath = resources;resources-mono
+instincte45mm.sourcePath = source;source-mono
+instincte45mm.resourcePath = resources;resources-mono
+
+# Color, 260 x 260
+fenix6.sourcePath = source;source-color;source-color-260
+fenix6.resourcePath = resources;resources-color;resources-color-260
+fenix6pro.sourcePath = source;source-color;source-color-260
+fenix6pro.resourcePath = resources;resources-color;resources-color-260
+fenix7.sourcePath = source;source-color;source-color-260
+fenix7.resourcePath = resources;resources-color;resources-color-260
+fenix7pro.sourcePath = source;source-color;source-color-260
+fenix7pro.resourcePath = resources;resources-color;resources-color-260
+fenix7pronowifi.sourcePath = source;source-color;source-color-260
+fenix7pronowifi.resourcePath = resources;resources-color;resources-color-260
+fenix8solar47mm.sourcePath = source;source-color;source-color-260
+fenix8solar47mm.resourcePath = resources;resources-color;resources-color-260
+fenix9prosolar47mm.sourcePath = source;source-color;source-color-260
+fenix9prosolar47mm.resourcePath = resources;resources-color;resources-color-260
+fr255.sourcePath = source;source-color;source-color-260
+fr255.resourcePath = resources;resources-color;resources-color-260
+fr255m.sourcePath = source;source-color;source-color-260
+fr255m.resourcePath = resources;resources-color;resources-color-260
+fr955.sourcePath = source;source-color;source-color-260
+fr955.resourcePath = resources;resources-color;resources-color-260
+
+# Color, 280 x 280
+descentmk2.sourcePath = source;source-color;source-color-280
+descentmk2.resourcePath = resources;resources-color;resources-color-280
+enduro.sourcePath = source;source-color;source-color-280
+enduro.resourcePath = resources;resources-color;resources-color-280
+enduro3.sourcePath = source;source-color;source-color-280
+enduro3.resourcePath = resources;resources-color;resources-color-280
+enduro4.sourcePath = source;source-color;source-color-280
+enduro4.resourcePath = resources;resources-color;resources-color-280
+fenix6xpro.sourcePath = source;source-color;source-color-280
+fenix6xpro.resourcePath = resources;resources-color;resources-color-280
+fenix7x.sourcePath = source;source-color;source-color-280
+fenix7x.resourcePath = resources;resources-color;resources-color-280
+fenix7xpro.sourcePath = source;source-color;source-color-280
+fenix7xpro.resourcePath = resources;resources-color;resources-color-280
+fenix7xpronowifi.sourcePath = source;source-color;source-color-280
+fenix7xpronowifi.resourcePath = resources;resources-color;resources-color-280
+fenix8solar51mm.sourcePath = source;source-color;source-color-280
+fenix8solar51mm.resourcePath = resources;resources-color;resources-color-280
+fenix9prosolar51mm.sourcePath = source;source-color;source-color-280
+fenix9prosolar51mm.resourcePath = resources;resources-color;resources-color-280
+
+# AMOLED, 360 x 360
+fr265s.sourcePath = source;source-amoled
+fr265s.resourcePath = resources;resources-amoled;resources-amoled-360
+venu2s.sourcePath = source;source-amoled
+venu2s.resourcePath = resources;resources-amoled;resources-amoled-360
+
+# AMOLED, 390 x 390
+approachs50.sourcePath = source;source-amoled
+approachs50.resourcePath = resources;resources-amoled;resources-amoled-390
+approachs7042mm.sourcePath = source;source-amoled
+approachs7042mm.resourcePath = resources;resources-amoled;resources-amoled-390
+descentg2.sourcePath = source;source-amoled
+descentg2.resourcePath = resources;resources-amoled;resources-amoled-390
+descentmk343mm.sourcePath = source;source-amoled
+descentmk343mm.resourcePath = resources;resources-amoled;resources-amoled-390
+epix2pro42mm.sourcePath = source;source-amoled
+epix2pro42mm.resourcePath = resources;resources-amoled;resources-amoled-390
+fr165.sourcePath = source;source-amoled
+fr165.resourcePath = resources;resources-amoled;resources-amoled-390
+fr165m.sourcePath = source;source-amoled
+fr165m.resourcePath = resources;resources-amoled;resources-amoled-390
+fr170.sourcePath = source;source-amoled
+fr170.resourcePath = resources;resources-amoled;resources-amoled-390
+fr170m.sourcePath = source;source-amoled
+fr170m.resourcePath = resources;resources-amoled;resources-amoled-390
+fr57042mm.sourcePath = source;source-amoled
+fr57042mm.resourcePath = resources;resources-amoled;resources-amoled-390
+fr70.sourcePath = source;source-amoled
+fr70.resourcePath = resources;resources-amoled;resources-amoled-390
+instinct3amoled45mm.sourcePath = source;source-amoled
+instinct3amoled45mm.resourcePath = resources;resources-amoled;resources-amoled-390
+marq2.sourcePath = source;source-amoled
+marq2.resourcePath = resources;resources-amoled;resources-amoled-390
+marq2aviator.sourcePath = source;source-amoled
+marq2aviator.resourcePath = resources;resources-amoled;resources-amoled-390
+venu.sourcePath = source;source-amoled
+venu.resourcePath = resources;resources-amoled;resources-amoled-390
+venu3s.sourcePath = source;source-amoled
+venu3s.resourcePath = resources;resources-amoled;resources-amoled-390
+venu441mm.sourcePath = source;source-amoled
+venu441mm.resourcePath = resources;resources-amoled;resources-amoled-390
+venud.sourcePath = source;source-amoled
+venud.resourcePath = resources;resources-amoled;resources-amoled-390
+vivoactive5.sourcePath = source;source-amoled
+vivoactive5.resourcePath = resources;resources-amoled;resources-amoled-390
+vivoactive6.sourcePath = source;source-amoled
+vivoactive6.resourcePath = resources;resources-amoled;resources-amoled-390
+
+# AMOLED, 416 x 416
+approachs7243mm.sourcePath = source;source-amoled
+approachs7243mm.resourcePath = resources;resources-amoled;resources-amoled-416
+d2airx10.sourcePath = source;source-amoled
+d2airx10.resourcePath = resources;resources-amoled;resources-amoled-416
+d2mach1.sourcePath = source;source-amoled
+d2mach1.resourcePath = resources;resources-amoled;resources-amoled-416
+epix2.sourcePath = source;source-amoled
+epix2.resourcePath = resources;resources-amoled;resources-amoled-416
+epix2pro47mm.sourcePath = source;source-amoled
+epix2pro47mm.resourcePath = resources;resources-amoled;resources-amoled-416
+fenix843mm.sourcePath = source;source-amoled
+fenix843mm.resourcePath = resources;resources-amoled;resources-amoled-416
+fenix943mm.sourcePath = source;source-amoled
+fenix943mm.resourcePath = resources;resources-amoled;resources-amoled-416
+fenix9pro43mm.sourcePath = source;source-amoled
+fenix9pro43mm.resourcePath = resources;resources-amoled;resources-amoled-416
+fenixe.sourcePath = source;source-amoled
+fenixe.resourcePath = resources;resources-amoled;resources-amoled-416
+fr265.sourcePath = source;source-amoled
+fr265.resourcePath = resources;resources-amoled;resources-amoled-416
+instinct3amoled50mm.sourcePath = source;source-amoled
+instinct3amoled50mm.resourcePath = resources;resources-amoled;resources-amoled-416
+venu2.sourcePath = source;source-amoled
+venu2.resourcePath = resources;resources-amoled;resources-amoled-416
+venu2plus.sourcePath = source;source-amoled
+venu2plus.resourcePath = resources;resources-amoled;resources-amoled-416
+
+# AMOLED, 454 x 454
+approachs7047mm.sourcePath = source;source-amoled
+approachs7047mm.resourcePath = resources;resources-amoled;resources-amoled-454
+approachs7247mm.sourcePath = source;source-amoled
+approachs7247mm.resourcePath = resources;resources-amoled;resources-amoled-454
+d2mach2.sourcePath = source;source-amoled
+d2mach2.resourcePath = resources;resources-amoled;resources-amoled-454
+d2mach2pro.sourcePath = source;source-amoled
+d2mach2pro.resourcePath = resources;resources-amoled;resources-amoled-454
+descentmk351mm.sourcePath = source;source-amoled
+descentmk351mm.resourcePath = resources;resources-amoled;resources-amoled-454
+epix2pro51mm.sourcePath = source;source-amoled
+epix2pro51mm.resourcePath = resources;resources-amoled;resources-amoled-454
+fenix847mm.sourcePath = source;source-amoled
+fenix847mm.resourcePath = resources;resources-amoled;resources-amoled-454
+fenix8pro47mm.sourcePath = source;source-amoled
+fenix8pro47mm.resourcePath = resources;resources-amoled;resources-amoled-454
+fenix947mm.sourcePath = source;source-amoled
+fenix947mm.resourcePath = resources;resources-amoled;resources-amoled-454
+fenix9pro47mm.sourcePath = source;source-amoled
+fenix9pro47mm.resourcePath = resources;resources-amoled;resources-amoled-454
+fr57047mm.sourcePath = source;source-amoled
+fr57047mm.resourcePath = resources;resources-amoled;resources-amoled-454
+fr965.sourcePath = source;source-amoled
+fr965.resourcePath = resources;resources-amoled;resources-amoled-454
+fr970.sourcePath = source;source-amoled
+fr970.resourcePath = resources;resources-amoled;resources-amoled-454
+marq3.sourcePath = source;source-amoled
+marq3.resourcePath = resources;resources-amoled;resources-amoled-454
+venu3.sourcePath = source;source-amoled
+venu3.resourcePath = resources;resources-amoled;resources-amoled-454
+venu445mm.sourcePath = source;source-amoled
+venu445mm.resourcePath = resources;resources-amoled;resources-amoled-454
+
+# AMOLED, 466 x 466
+fenix9pro51mm.sourcePath = source;source-amoled
+fenix9pro51mm.resourcePath = resources;resources-amoled;resources-amoled-466

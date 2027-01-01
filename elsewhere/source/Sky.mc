@@ -1,20 +1,16 @@
-import Toybox.Graphics;
 import Toybox.Lang;
 import Toybox.Math;
 
-// Works out where the sun and moon really are, and draws them. Mirrors heavens() and draw_sky() in tools/make_art.py.
+// Works out where the sun and moon really are. SkyView draws them. Mirrors heavens() in tools/make_art.py.
 class Sky {
     enum { DAY, DUSK, NIGHT }
     private const RAD = 0.017453292519943295d;
-    private const MOON_R = 10;
-    private const MIST = 50; // rows from here down are misty at night
-    private const CRATERS = [-4, -3, -3, -3, -4, -2, -3, -2, 2, -5, 3, -5, 3, -4, 4, 2, 5, 2, 4, 3, 5, 3, 3, 3, -2, 4, -1, 4, -2, 5, 0, -1];
 
     var mode = DAY;
     var sun = null; // [x, y], or null when below the horizon
     var moon = null; // the same; also null while the sun is up or when too thin to see
-    private var _rows = []; // left and right edge of the lit part, for each line of the moon
-    private var _height = 0.0; // of the last body placed, in degrees
+    protected var _rows = []; // left and right edge of the lit part, for each line of the moon
+    protected var _height = 0.0; // of the last body placed, in degrees: after update, the sun
 
     function initialize() {
     }
@@ -42,8 +38,8 @@ class Sky {
             moon = null;
         }
         _rows = [];
-        for (var y = -MOON_R; y <= MOON_R; y++) {
-            var w = Math.sqrt(MOON_R * MOON_R + 6 - y * y);
+        for (var y = -Dial.MOON_R; y <= Dial.MOON_R; y++) {
+            var w = Math.sqrt(Dial.MOON_R * Dial.MOON_R + Dial.MOON_ROUND - y * y);
             _rows.add(phase < 180 ? [Math.round(w * k).toNumber(), Math.round(w).toNumber()]
                 : [-Math.round(w).toNumber(), Math.round(-w * k).toNumber()]);
         }
@@ -62,7 +58,7 @@ class Sky {
             return null;
         }
         var part = (hour + half) / (2 * half);
-        return [Math.round(18 + 84 * part).toNumber(), Math.round(76 - 46 * Math.sin(Math.PI * part)).toNumber()];
+        return [Math.round(Dial.PATH_LEFT + Dial.PATH_WIDTH * part).toNumber(), Math.round(Dial.PATH_BASE - Dial.PATH_RISE * Math.sin(Math.PI * part)).toNumber()];
     }
 
     private function wrap(angle) {
@@ -75,50 +71,5 @@ class Sky {
 
     private function c(angle) {
         return Math.cos(angle * RAD);
-    }
-
-    function draw(dc) {
-        if (moon != null) {
-            drawMoon(dc, moon[0], moon[1]);
-        }
-        if (sun != null) {
-            dc.setColor(Graphics.COLOR_BLACK, Graphics.COLOR_TRANSPARENT);
-            dc.fillCircle(sun[0], sun[1], 12);
-            dc.setColor(Graphics.COLOR_WHITE, Graphics.COLOR_TRANSPARENT);
-            dc.fillCircle(sun[0], sun[1], 11);
-        }
-    }
-
-    private function drawMoon(dc, x, y) {
-        for (var i = 0; i < _rows.size(); i++) {
-            var a = _rows[i][0];
-            var b = _rows[i][1];
-            var row = y + i - MOON_R;
-            if (mode == NIGHT) { // the dark side hides the stars, but not the mist; there the lit part only gets an edge
-                dc.setColor(Graphics.COLOR_BLACK, Graphics.COLOR_TRANSPARENT);
-                if (row < MIST) {
-                    var w = (b > -a ? b : -a) + 1;
-                    dc.fillRectangle(x - w, row, 2 * w + 1, 1);
-                } else if (b > a) {
-                    dc.fillRectangle(x + a - 1, row, b - a + 3, 1);
-                }
-            }
-            if (b > a) {
-                dc.setColor(Graphics.COLOR_WHITE, Graphics.COLOR_TRANSPARENT);
-                dc.fillRectangle(x + a, row, b - a + 1, 1);
-                if (mode != NIGHT) {
-                    dc.setColor(Graphics.COLOR_BLACK, Graphics.COLOR_TRANSPARENT);
-                    dc.drawPoint(x + a, row);
-                    dc.drawPoint(x + b, row);
-                }
-            }
-        }
-        dc.setColor(Graphics.COLOR_BLACK, Graphics.COLOR_TRANSPARENT);
-        for (var i = 0; i < CRATERS.size(); i += 2) {
-            var row = _rows[CRATERS[i + 1] + MOON_R];
-            if (CRATERS[i] > row[0] + 1 && CRATERS[i] < row[1] - 1) {
-                dc.drawPoint(x + CRATERS[i], y + CRATERS[i + 1]);
-            }
-        }
     }
 }

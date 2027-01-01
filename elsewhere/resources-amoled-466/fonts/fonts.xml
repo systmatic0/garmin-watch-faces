@@ -1,0 +1,5 @@
+<fonts>
+    <font id="Time" filename="time.fnt" antialias="true"/>
+    <font id="Medium" filename="medium.fnt" antialias="true"/>
+    <font id="Icons" filename="icons.fnt" antialias="true"/>
+</fonts>

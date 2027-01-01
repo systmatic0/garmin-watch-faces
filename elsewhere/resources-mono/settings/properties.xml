@@ -1,0 +1,9 @@
+<resources>
+    <properties>
+        <property id="scene" type="number">0</property>
+        <property id="top" type="number">1</property>
+        <property id="ring" type="number">2</property>
+        <property id="third" type="number">12</property>
+        <property id="footer" type="number">10</property>
+    </properties>
+</resources>

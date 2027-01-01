@@ -16,6 +16,7 @@ class Metrics {
         CALORIES, DISTANCE, FLOORS, ALTITUDE, SUN, NOTIFICATIONS, INTENSITY
     }
     private const DAYS = ["SUN", "MON", "TUE", "WED", "THU", "FRI", "SAT"];
+    private const MONTHS = ["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"];
 
     // Slow-changing values, refreshed once a minute.
     private var _bodyBattery = null;
@@ -54,6 +55,10 @@ class Metrics {
 
     function dayOfMonth() {
         return Gregorian.info(Time.now(), Time.FORMAT_SHORT).day.toString();
+    }
+
+    function longDate() {
+        return weekday() + " " + dayOfMonth() + " " + MONTHS[Gregorian.info(Time.now(), Time.FORMAT_SHORT).month - 1];
     }
 
     function text(metric) {

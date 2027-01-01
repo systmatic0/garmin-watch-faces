@@ -33,7 +33,7 @@ module Settings {
         if (value instanceof Lang.Number && value >= 0 && value < optionNames(slot).size()) {
             return value;
         }
-        return [0, 1, 2, 12, 10][slot];
+        return Dial.DEFAULTS[slot];
     }
 
     function set(slot, value) {

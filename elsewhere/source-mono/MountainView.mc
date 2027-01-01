@@ -1,12 +1,10 @@
 import Toybox.Graphics;
 import Toybox.Lang;
 import Toybox.System;
-import Toybox.Time;
-import Toybox.Timer;
 import Toybox.WatchUi;
 
 // Positions here must match the layout section of tools/make_art.py.
-class MountainView extends WatchUi.WatchFace {
+class MountainView extends FaceView {
     private const SUN_ICON = "J"; // its letter in the icon font
     // Rise in pixels at the edge of the dial, following the edges of the time band.
     private const TIME_CURVE = 14;
@@ -17,18 +15,11 @@ class MountainView extends WatchUi.WatchFace {
     private const SNOW_SPAN = 90; // height the snow falls through before starting over; a multiple of 18 and 6 keeps all loops smooth
     private const SWAY = [0, 1, 2, 1];
 
-    private var _metrics;
-    private var _sky;
     private var _front = null; // trees and ground, drawn again over the sun and moon
-    private var _mode = -1; // day, dusk or night picture now loaded
     private var _scene = null;
-    private var _sceneId = -1;
-    private var _values = []; // the metrics in the round window
-    private var _footer = 0;
     private var _timeFont;
     private var _medFont;
     private var _iconFont;
-    private var _lastMinute = -1;
     // Moving parts: every frame stacked in one picture, shown through a box x, y, w, h.
     private const HAMMOCK_BOX = [64, 72, 41, 14];
     private const POOL_LEFT_BOX = [8, 95, 37, 7];
@@ -37,14 +28,9 @@ class MountainView extends WatchUi.WatchFace {
     private const SWING = [3, 4, 5, 6, 6, 6, 6, 5, 4, 3, 2, 1, 0, 0, 0, 0, 1, 2]; // frame order
     private var _parts = null;
     private var _flakes = null; // x, y, x, y, ... only loaded for the forest
-    private var _frame = 0;
-    private var _timer = null;
-    private var _awake = true;
 
     function initialize() {
-        WatchFace.initialize();
-        _metrics = new Metrics();
-        _sky = new Sky();
+        FaceView.initialize();
     }
 
     function onLayout(dc) {
@@ -53,76 +39,18 @@ class MountainView extends WatchUi.WatchFace {
         _iconFont = WatchUi.loadResource(Rez.Fonts.Icons);
     }
 
-    // Also runs when returning from the settings menu.
-    function onShow() {
-        _awake = true; // the user has just come here, so the watch is awake
-        loadSettings();
-        updateTimer(true);
-    }
-
-    function onHide() {
-        updateTimer(false);
-    }
-
-    // Garmin allows animation only from here until onEnterSleep, about ten seconds.
-    function onExitSleep() {
-        _awake = true;
-        updateTimer(true);
-        onTick(); // move at once, not after the first timer step
-    }
-
-    function onEnterSleep() {
-        _awake = false;
-        updateTimer(false);
-        WatchUi.requestUpdate();
-    }
-
-    private function updateTimer(visible) {
-        var run = visible && _awake;
-        if (run && _timer == null) {
-            _timer = new Timer.Timer();
-            _timer.start(method(:onTick), 200, true);
-        } else if (!run && _timer != null) {
-            _timer.stop();
-            _timer = null;
-        }
-    }
-
-    function onTick() as Void {
-        _frame = (_frame + 1) % SNOW_SPAN;
-        WatchUi.requestUpdate();
-    }
-
-    function loadSettings() {
-        _values = [Settings.get(1), Settings.get(2), Settings.get(3)];
-        _footer = Settings.get(4);
-        var id = Settings.get(0);
-        if (id != _sceneId) {
-            _sceneId = id;
-            _mode = -1;
-            _flakes = id == FOREST ? WatchUi.loadResource(Rez.JsonData.Flakes) : null;
-        }
-        updateSky();
-    }
-
-    // Moves the sun and moon, and loads other pictures when the light has changed.
-    private function updateSky() {
-        var place = _metrics.position();
-        _sky.update(Time.now().value(), place[0], place[1]);
-        var mode = _sky.mode;
-        if (mode == _mode) {
-            return;
-        }
+    protected function loadArt(scene, mode) {
+        _flakes = null;
         _scene = null; // free the old pictures before loading the next
         _front = null;
-        _scene = WatchUi.loadResource((_sceneId == FOREST
+        _scene = WatchUi.loadResource((scene == FOREST
             ? [Rez.Drawables.Forest0, Rez.Drawables.Forest1, Rez.Drawables.Forest2]
             : [Rez.Drawables.Bog0, Rez.Drawables.Bog1, Rez.Drawables.Bog2])[mode]);
-        _front = WatchUi.loadResource((_sceneId == FOREST
+        _front = WatchUi.loadResource((scene == FOREST
             ? [Rez.Drawables.ForestFront0, Rez.Drawables.ForestFront1, Rez.Drawables.ForestFront2]
             : [Rez.Drawables.BogFront0, Rez.Drawables.BogFront1, Rez.Drawables.BogFront2])[mode]);
         _parts = null;
-        if (_sceneId == FOREST) {
+        if (scene == FOREST) {
             _parts = [WatchUi.loadResource([Rez.Drawables.Fire0, Rez.Drawables.Fire1, Rez.Drawables.Fire2][mode])];
         } else {
             _parts = [
@@ -131,16 +59,14 @@ class MountainView extends WatchUi.WatchFace {
                 WatchUi.loadResource([Rez.Drawables.PoolRight0, Rez.Drawables.PoolRight1, Rez.Drawables.PoolRight2][mode])
             ];
         }
-        _mode = mode;
+        if (scene == FOREST) {
+            _flakes = WatchUi.loadResource(Rez.JsonData.Flakes);
+        }
     }
 
     function onUpdate(dc) {
         var clock = System.getClockTime();
-        if (clock.min != _lastMinute) {
-            _lastMinute = clock.min;
-            _metrics.refresh();
-            loadSettings();
-        }
+        refresh(clock);
 
         dc.clearClip();
         dc.drawBitmap(0, 0, _scene);
@@ -314,31 +240,5 @@ class MountainView extends WatchUi.WatchFace {
             pieces = [[88 - dc.getTextWidthInPixels(text, _medFont) / 2, 154, _medFont, text]];
         }
         drawCurved(dc, pieces, FOOTER_CURVE);
-    }
-
-    // Draws [x, y, font, text] pieces bent into a bowl. Neighbouring columns with
-    // the same lift share one clipped strip, so this takes only about ten passes.
-    private function drawCurved(dc, pieces, curve) {
-        var last = pieces[pieces.size() - 1];
-        var end = last[0] + dc.getTextWidthInPixels(last[3], last[2]);
-        var x = pieces[0][0];
-        while (x < end) {
-            var lift = liftAt(x, curve);
-            var next = x + 1;
-            while (next < end && liftAt(next, curve) == lift) {
-                next++;
-            }
-            dc.setClip(x, 100, next - x, 76);
-            for (var i = 0; i < pieces.size(); i++) {
-                var p = pieces[i];
-                dc.drawText(p[0], p[1] - lift, p[2], p[3], Graphics.TEXT_JUSTIFY_LEFT);
-            }
-            x = next;
-        }
-        dc.clearClip();
-    }
-
-    private function liftAt(x, curve) {
-        return (curve * (x - 88) * (x - 88) + 3698) / 7396; // 7396 = 86 squared; rounds to nearest
     }
 }

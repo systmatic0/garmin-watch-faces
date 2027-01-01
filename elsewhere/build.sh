@@ -26,7 +26,7 @@ fi
 if [ "$RUN" = store ]; then
     # Built from a copy in a temporary folder: the file records the paths it was built from.
     HERE="$PWD"; COPY="$(mktemp -d)"; trap 'rm -rf "$COPY"' EXIT
-    cp -R source resources manifest.xml monkey.jungle "$COPY"; mkdir -p store
+    cp -R source* resources* manifest.xml monkey.jungle "$COPY"; mkdir -p store
     (cd "$COPY" && "$SDK/bin/monkeyc" -e -r -f monkey.jungle -y "$HERE/../developer_key.der" -o Elsewhere.iq -w)
     mv "$COPY/Elsewhere.iq" store/Elsewhere.iq
     echo "Built store/Elsewhere.iq"; exit

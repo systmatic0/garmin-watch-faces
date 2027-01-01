@@ -1,6 +1,6 @@
 Elsewhere
 
-Small pixel places for Instinct watches, under the real sky.
+Small pixel places under the real sky.
 
 Choose where to be:
 - Wild bog: an Estonian bog with a hammock between two pines
@@ -10,10 +10,14 @@ More sceneries may follow.
 
 - The sun and moon follow the real sky where you are. The moon comes out after sunset, in its actual phase.
 - When you raise your wrist, the scenery moves for about ten seconds: the hammock swings, the water ripples, the fire burns, the snow falls. Then everything holds still to save battery.
-- The round window shows up to three values and rearranges itself as the numbers grow.
+- On AMOLED, the always-on screen keeps the time, the top value and the fire or hammock on black.
+- On the black and white Instinct, the round window shows up to three values and rearranges itself as the numbers grow.
 - Choose the scenery and every value in the settings: steps, body battery, heart rate, watch battery, date, calories, distance, floors, altitude, sunrise and sunset, notifications or intensity minutes.
 
-Free. Made for the Instinct 2X, Instinct 2, Instinct 3 Solar, Instinct E 45 mm and Descent G1.
+Free. It looks different on each kind of screen:
+- Black and white: Instinct 2X, Instinct 2, Instinct 3 Solar, Instinct E 45 mm and Descent G1
+- Color: many fenix 6, 7, 8 Solar and 9 Pro Solar models, Enduro, Forerunner 255 and 955, Descent Mk2
+- AMOLED: round AMOLED models of fenix, epix, Forerunner, Venu, vívoactive, MARQ, D2, Approach and Descent, and Instinct 3 AMOLED
 
 Location is used only on the watch, to place the sun and moon. The watch face sends nothing anywhere.
 

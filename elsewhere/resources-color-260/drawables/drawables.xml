@@ -1,0 +1,76 @@
+<resources>
+    <drawables>
+        <bitmap id="Bog0" filename="bog_day.png" dithering="none">
+            <palette disableTransparency="true"><color>000000</color><color>555555</color><color>AA0000</color><color>AAAAAA</color><color>FF5500</color><color>FFAA00</color><color>FFAA55</color><color>FFFFFF</color></palette>
+        </bitmap>
+        <bitmap id="BogFront0" filename="bog_front_day.png" dithering="none">
+            <palette disableTransparency="false"><color>000000</color><color>555555</color><color>AA0000</color><color>AAAAAA</color><color>FF5500</color><color>FFAA00</color><color>FFAA55</color><color>FFFFFF</color></palette>
+        </bitmap>
+        <bitmap id="Hammock0" filename="hammock_day.png" dithering="none">
+            <palette disableTransparency="true"><color>000000</color><color>555555</color><color>AA0000</color><color>AAAAAA</color><color>FF5500</color><color>FFAA00</color><color>FFAA55</color><color>FFFFFF</color></palette>
+        </bitmap>
+        <bitmap id="PoolLeft0" filename="pool_left_day.png" dithering="none">
+            <palette disableTransparency="true"><color>000000</color><color>555555</color><color>AAAAAA</color><color>FFFFFF</color></palette>
+        </bitmap>
+        <bitmap id="PoolRight0" filename="pool_right_day.png" dithering="none">
+            <palette disableTransparency="true"><color>000000</color><color>555555</color><color>AAAAAA</color><color>FFFFFF</color></palette>
+        </bitmap>
+        <bitmap id="Bog1" filename="bog_dusk.png" dithering="none">
+            <palette disableTransparency="true"><color>000000</color><color>555555</color><color>AA0000</color><color>AAAAAA</color><color>FF5500</color><color>FFAA00</color><color>FFFFFF</color></palette>
+        </bitmap>
+        <bitmap id="BogFront1" filename="bog_front_dusk.png" dithering="none">
+            <palette disableTransparency="false"><color>000000</color><color>555555</color><color>AA0000</color><color>AAAAAA</color><color>FF5500</color><color>FFAA00</color><color>FFFFFF</color></palette>
+        </bitmap>
+        <bitmap id="Hammock1" filename="hammock_dusk.png" dithering="none">
+            <palette disableTransparency="true"><color>000000</color><color>555555</color><color>AA0000</color><color>AAAAAA</color><color>FF5500</color><color>FFAA00</color><color>FFFFFF</color></palette>
+        </bitmap>
+        <bitmap id="PoolLeft1" filename="pool_left_dusk.png" dithering="none">
+            <palette disableTransparency="true"><color>000000</color><color>555555</color><color>AAAAAA</color><color>FFFFFF</color></palette>
+        </bitmap>
+        <bitmap id="PoolRight1" filename="pool_right_dusk.png" dithering="none">
+            <palette disableTransparency="true"><color>000000</color><color>555555</color><color>AAAAAA</color><color>FFFFFF</color></palette>
+        </bitmap>
+        <bitmap id="Bog2" filename="bog_night.png" dithering="none">
+            <palette disableTransparency="true"><color>000000</color><color>555555</color><color>AA5500</color><color>AAAAAA</color><color>FFAA55</color><color>FFFFFF</color></palette>
+        </bitmap>
+        <bitmap id="BogFront2" filename="bog_front_night.png" dithering="none">
+            <palette disableTransparency="false"><color>000000</color><color>555555</color><color>AA5500</color><color>AAAAAA</color><color>FFAA55</color><color>FFFFFF</color></palette>
+        </bitmap>
+        <bitmap id="Hammock2" filename="hammock_night.png" dithering="none">
+            <palette disableTransparency="true"><color>000000</color><color>555555</color><color>AA5500</color><color>AAAAAA</color><color>FFAA55</color><color>FFFFFF</color></palette>
+        </bitmap>
+        <bitmap id="PoolLeft2" filename="pool_left_night.png" dithering="none">
+            <palette disableTransparency="true"><color>000000</color><color>555555</color><color>AAAAAA</color><color>FFFFFF</color></palette>
+        </bitmap>
+        <bitmap id="PoolRight2" filename="pool_right_night.png" dithering="none">
+            <palette disableTransparency="true"><color>000000</color><color>555555</color><color>AAAAAA</color><color>FFFFFF</color></palette>
+        </bitmap>
+        <bitmap id="Forest0" filename="forest_day.png" dithering="none">
+            <palette disableTransparency="true"><color>000000</color><color>555555</color><color>AAAAAA</color><color>FF5500</color><color>FFAA00</color><color>FFFF55</color><color>FFFFFF</color></palette>
+        </bitmap>
+        <bitmap id="ForestFront0" filename="forest_front_day.png" dithering="none">
+            <palette disableTransparency="false"><color>000000</color><color>555555</color><color>AAAAAA</color><color>FF5500</color><color>FFAA00</color><color>FFFF55</color><color>FFFFFF</color></palette>
+        </bitmap>
+        <bitmap id="Fire0" filename="fire_day.png" dithering="none">
+            <palette disableTransparency="true"><color>000000</color><color>555555</color><color>AAAAAA</color><color>FF5500</color><color>FFAA00</color><color>FFFF55</color><color>FFFFFF</color></palette>
+        </bitmap>
+        <bitmap id="Forest1" filename="forest_dusk.png" dithering="none">
+            <palette disableTransparency="true"><color>000000</color><color>555555</color><color>AAAAAA</color><color>FF5500</color><color>FFAA00</color><color>FFFF55</color><color>FFFFFF</color></palette>
+        </bitmap>
+        <bitmap id="ForestFront1" filename="forest_front_dusk.png" dithering="none">
+            <palette disableTransparency="false"><color>000000</color><color>555555</color><color>AAAAAA</color><color>FF5500</color><color>FFAA00</color><color>FFFF55</color><color>FFFFFF</color></palette>
+        </bitmap>
+        <bitmap id="Fire1" filename="fire_dusk.png" dithering="none">
+            <palette disableTransparency="true"><color>000000</color><color>555555</color><color>AAAAAA</color><color>FF5500</color><color>FFAA00</color><color>FFFF55</color><color>FFFFFF</color></palette>
+        </bitmap>
+        <bitmap id="Forest2" filename="forest_night.png" dithering="none">
+            <palette disableTransparency="true"><color>000000</color><color>555555</color><color>AAAAAA</color><color>FF5500</color><color>FFAA00</color><color>FFAA55</color><color>FFFF55</color><color>FFFFFF</color></palette>
+        </bitmap>
+        <bitmap id="ForestFront2" filename="forest_front_night.png" dithering="none">
+            <palette disableTransparency="false"><color>000000</color><color>555555</color><color>AAAAAA</color><color>FF5500</color><color>FFAA00</color><color>FFAA55</color><color>FFFF55</color><color>FFFFFF</color></palette>
+        </bitmap>
+        <bitmap id="Fire2" filename="fire_night.png" dithering="none">
+            <palette disableTransparency="true"><color>000000</color><color>555555</color><color>FF5500</color><color>FFAA00</color><color>FFAA55</color><color>FFFF55</color><color>FFFFFF</color></palette>
+        </bitmap>
+    </drawables>
+</resources>

@@ -50,8 +50,8 @@ def font(name, w, h, t, gap, gl=None):
         sheet.paste(g.convert('L'), (x,1))
         rows.append(f"char id={ord(c)} x={x} y=1 width={g.width} height={h} xoffset=0 yoffset=0 xadvance={g.width+gap} page=0 chnl=15"); x += g.width+2
     assert x < 256
-    sheet.save(f"{R}/resources/fonts/{name}.png")
-    open(f"{R}/resources/fonts/{name}.fnt","w").write("\n".join([
+    sheet.save(f"{R}/resources-mono/fonts/{name}.png")
+    open(f"{R}/resources-mono/fonts/{name}.fnt","w").write("\n".join([
         f'info face="{name}" size={h} bold=0 italic=0 charset="" unicode=1 stretchH=100 smooth=0 aa=1 padding=0,0,0,0 spacing=1,1 outline=0',
         f'common lineHeight={h} base={h} scaleW=256 scaleH=32 pages=1 packed=0 alphaChnl=0 redChnl=0 greenChnl=0 blueChnl=0',
         f'page id=0 file="{name}.png"', f'chars count={len(rows)}', *rows])+"\n")
@@ -371,7 +371,7 @@ def preview(base, values, footer, t, sec=""):
     return v
 
 def save_all():
-    folder = f"{R}/resources/drawables"; ids = [("LauncherIcon", "launcher_icon")]
+    folder = f"{R}/resources-mono/drawables"; ids = [("LauncherIcon", "launcher_icon")]
     def save(im, ident, name): im.save(f"{folder}/{name}.png"); ids.append((ident, name))
     for name,_ in SCENES:
         for mode,label in enumerate(MODES):
@@ -382,8 +382,8 @@ def save_all():
     save(at_frame("forest", 5, heavens(1798223400, 59.4, 24.7)).crop((57,44,119,106)), "ForestIcon", "forest_icon")
     open(f"{folder}/drawables.xml","w").write("<resources>\n    <drawables>\n" + "".join(
         f'        <bitmap id="{i}" filename="{n}.png" dithering="none"/>\n' for i,n in ids) + "    </drawables>\n</resources>\n")
-    os.makedirs(f"{R}/resources/data", exist_ok=True)
-    open(f"{R}/resources/data/flakes.json","w").write(str([v for f in FLAKES for v in f]))
+    os.makedirs(f"{R}/resources-mono/data", exist_ok=True)
+    open(f"{R}/resources-mono/data/flakes.json","w").write(str([v for f in FLAKES for v in f]))
 
 def cell(name, when, body, frame=5, steps=8432, minutes=95, awake=False):
     """One finished face at a moment in time, for Tallinn."""
